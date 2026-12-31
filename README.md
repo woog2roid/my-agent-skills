@@ -6,7 +6,7 @@ The skills, plugins, and tools I use with coding agents, organized by when I rea
 
 1. [Productivity Module](#productivity-module)
 2. [Long-Term Memory](#long-term-memory)
-3. [Agent / Harness](#agent--harness)
+3. [Agent Workflows](#agent-workflows)
 4. [Visual Explanations](#visual-explanations)
 5. [Writing and Documentation](#writing-and-documentation)
 
@@ -24,12 +24,11 @@ The skills, plugins, and tools I use with coding agents, organized by when I rea
 | --- | --- |
 | [hindsight](https://github.com/hindsightai/hindsight) | When I revisit a project, recall past decisions and the context behind them across sessions. |
 
-## Agent / Harness
+## Agent Workflows
 
 | Tool | When I use it |
 | --- | --- |
 | [superpowers](https://github.com/obra/superpowers) | For a feature or bug fix, work through design, planning, tests, implementation, and review. |
-| [harness](https://github.com/revfactory/harness) | When a project needs multiple agents, define their roles and how they hand work to each other. |
 
 ## Visual Explanations
 
