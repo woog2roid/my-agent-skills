@@ -45,7 +45,7 @@ The first five sections cover tools I’ve used and found especially helpful. [R
 | Tool | When I use it |
 | --- | --- |
 | [doc-coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | Draft a proposal section by section, then check whether a reader can follow it without our chat history. |
-| `architecture-writing-skills` | Document the constraints, alternatives, and trade-offs behind an architecture decision. |
+| [architecture-writing-skills](https://academy.claude.com/use-cases/design-doc) | Document the constraints, alternatives, and trade-offs behind an architecture decision. See Claude’s [`/architecture`](https://claude.ai/new?q=%2Farchitecture&surface=cowork) command. |
 | [korean-skills](https://github.com/DaleSeo/korean-skills) | Polish a Korean draft by checking grammar, smoothing out awkward phrasing, and keeping the tone consistent. |
 
 ## References
